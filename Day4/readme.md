@@ -19,12 +19,12 @@ The maximum-sum contiguous subarray is:
 [4, 5]
 Its sum is: 4+5=9
 
-6. Constraints
+Constraints
 - 1 ≤ N ≤ 100000
 - -10^4 ≤ array[i] ≤ 10^4
 - The array may contain negative numbers
 
-7. Rules
+Rules
 - Use Java.
 - Use class Main and Scanner.
 - Do not sort the array.
