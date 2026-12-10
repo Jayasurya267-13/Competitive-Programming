@@ -37,3 +37,46 @@ Rules
   - Prefix construction: O(N)
   - Each query: O(1)
   - Total: O(N + Q)
+
+  ---
+Problem 2: 
+Count Subarrays with Sum K
+
+You are given an integer array of size N and an integer K.
+Find the total number of contiguous subarrays whose sum is equal to K.
+A subarray must contain continuous elements.
+
+Input:
+5
+1 2 3 -2 2
+3
+
+Output:
+4
+
+Explanation
+Array: [1, 2, 3, -2, 2]
+
+Target: K = 3
+
+The valid subarrays are:
+Subarray	Sum
+[1, 2]	3
+[3]	3
+[3, -2, 2]	3
+[2, 3, -2]	3
+
+6. Constraints
+- 1 ≤ N ≤ 100000
+- -10^9 ≤ array[i] ≤ 10^9
+
+Rules:
+- Use Java.
+- Use HashMap.
+- Do not use nested loops.
+- Do not sort the array.
+
+Expected complexity:
+- Time: O(N)
+- Extra space: O(1)
+
