@@ -66,7 +66,7 @@ Subarray	Sum
 [3, -2, 2]	3
 [2, 3, -2]	3
 
-6. Constraints
+Constraints
 - 1 ≤ N ≤ 100000
 - -10^9 ≤ array[i] ≤ 10^9
 
@@ -80,3 +80,37 @@ Expected complexity:
 - Time: O(N)
 - Extra space: O(1)
 
+---
+Problem 3: 
+Longest Subarray with Sum K
+
+You are given an array of N integers and a target sum K.
+Find the length of the longest contiguous subarray whose sum is equal to K.
+If no such subarray exists, print 0.
+
+Input:
+6
+1 2 1 1 1 2
+3
+
+Output:
+3
+
+Explanation
+1. Calculate the current prefix sum.
+2. Check whether prefixSum - K exists.
+3. If it exists, calculate the subarray length.
+4. Update the maximum length.
+5. Store the prefix sum only if it is not already present.
+
+Constraints
+- 1 ≤ N ≤ 100000
+- -10^9 ≤ array[i] ≤ 10^9
+
+Rules
+- Use Java.
+- Use HashMap.
+- Do not use nested loops.
+- Do not sort the array.
+- Expected time complexity: O(N) average
+---
