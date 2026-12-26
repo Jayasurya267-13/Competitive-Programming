@@ -22,10 +22,12 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/0049-group-anagrams) |
+| [3842-toggle-light-bulbs](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/0049-group-anagrams) |
+| [3842-toggle-light-bulbs](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -34,4 +36,9 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/0049-group-anagrams) |
+| [3842-toggle-light-bulbs](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
