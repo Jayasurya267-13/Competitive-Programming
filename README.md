@@ -23,6 +23,7 @@
 | ------- |
 | [0049-group-anagrams](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/0049-group-anagrams) |
 | [3842-toggle-light-bulbs](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -41,4 +42,8 @@
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/3842-toggle-light-bulbs) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
