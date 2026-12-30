@@ -23,6 +23,7 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/0049-group-anagrams) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -30,11 +31,13 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/0049-group-anagrams) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/0049-group-anagrams) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sorting
 |  |
 | ------- |
@@ -64,4 +67,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
