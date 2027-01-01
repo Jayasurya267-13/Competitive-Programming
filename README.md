@@ -72,4 +72,12 @@
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/2053-kth-distinct-string-in-an-array) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
