@@ -31,12 +31,14 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/0049-group-anagrams) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/0049-group-anagrams) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Jayasurya267-13/Competitive-Programming/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sorting
 |  |
